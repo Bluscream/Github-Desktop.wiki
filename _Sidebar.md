@@ -1,5 +1,5 @@
 ## Official Links
-[Official Docs](https://help.github.com/desktop)
+[Official Documentation](https://help.github.com/desktop)
 ## Links
 [Github Desktop Tutorial](https://github.com/Zednosius/More_Events_Mod_Beta/wiki/Github-Desktop-Tutorial)
 
